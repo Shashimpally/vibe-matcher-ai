@@ -125,4 +125,5 @@ This approach showcases the future of AI-powered personalization in retail and s
 Shashi Kumar
 💼 AI Intern Candidate — Nexora
 📧 Email: (shashimpally02@gmail.com)
-🔗 GitHub: https://github.com/<shashimpally02 >/vibe-matcher-ai
+
+🔗 GitHub: https://github.com/<shashimpally>/vibe-matcher-ai
